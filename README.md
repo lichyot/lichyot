@@ -90,11 +90,10 @@ lema: "A qualidade nunca é um acidente; é sempre o resultado de um esforço in
 | Projeto | Descrição | Stack |
 |---|---|---|
 | 📁 [**compras**](https://github.com/lichyot/compras) | Projeto de testes de API | <img src="https://img.shields.io/badge/API-0d1117?style=flat-square&logo=swagger&logoColor=85EA2D" /> |
-| 📁 [**api-contrato-ebac**](https://github.com/lichyot/api-contrato-ebac) | Testes de API e de contrato | <img src="https://img.shields.io/badge/Contrato-0d1117?style=flat-square&logo=json&logoColor=white" /> |
+| 📁 [**teste-ebac-ui**](https://github.com/lichyot/teste-ebac-ui) | Testes de UI (EBAC) | <img src="https://img.shields.io/badge/Cypress-0d1117?style=flat-square&logo=cypress&logoColor=69D3A7" /> |
 | 📁 [**robot-api**](https://github.com/lichyot/robot-api) | Testes de API com Robot Framework | <img src="https://img.shields.io/badge/Robot_Framework-0d1117?style=flat-square&logo=robotframework&logoColor=white" /> |
 | 📁 [**robot-framework-mobile**](https://github.com/lichyot/robot-framework-mobile) | Base para automação mobile | <img src="https://img.shields.io/badge/Appium-0d1117?style=flat-square&logo=appium&logoColor=EE376D" /> |
 | 📁 [**clone-tabnews**](https://github.com/lichyot/clone-tabnews) | Implementação do TabNews (curso.dev) | <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" /> |
-| 📁 [**est_alg_galego**](https://github.com/lichyot/est_alg_galego) | Estruturas de Dados e Algoritmos | <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" /> |
 
 ---
 
