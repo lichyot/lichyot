@@ -1,81 +1,100 @@
-<h1 align="center">Olá! Eu sou o Douglas 👋</h1>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a48,100:7aa2f7&height=220&section=header&text=Douglas%20Ferreira&fontSize=52&fontColor=e6edf3&fontAlignY=38&desc=Quality%20Assurance%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Header" />
+</p>
 
 <p align="center">
-  <i>Quality Assurance • Testes Automatizados • Robot Framework • Cypress</i>
+  <a href="https://github.com/lichyot">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=%F0%9F%A7%AA+Testes+Automatizados+%E2%80%A2+API+%E2%80%A2+Web+%E2%80%A2+Mobile;%F0%9F%A4%96+Robot+Framework+%7C+Cypress+%7C+Playwright;%F0%9F%93%9C+Contratos+de+API+e+JSON+Schema;%F0%9F%A7%A0+Estudando+Estruturas+de+Dados+e+Algoritmos" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/douglas-ferreira-ti/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/📍_Brasil-0d1117?style=for-the-badge" alt="Brasil" />
+  <img src="https://komarev.com/ghpvc/?username=lichyot&label=Visitas&color=7aa2f7&style=for-the-badge" alt="Visitas ao perfil" />
 </p>
 
 ---
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Quality+Assurance+Engineer;Especialista+em+Testes+Automatizados;Robot+Framework+%7C+Cypress+Expert;Sempre+aprendendo+algo+novo!" alt="Typing SVG" />
-</div>
+## 👨‍💻 Sobre mim
 
-## 🚀 Sobre mim
-
-💼 Engenheiro de Qualidade com foco em **automação de testes** e melhoria contínua de processos de software.
-
-🔍 **Especialidades:**
-- 🤖 Testes Automatizados (API, Web, Mobile)
-- 🧪 Frameworks: Robot Framework, Cypress
-- ☁️ Integração Contínua: GitHub Actions, Docker
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-
-<div align="center">
-
-### 🧪 Testing Frameworks
-![Robot Framework](https://img.shields.io/badge/-Robot%20Framework-000000?style=for-the-badge&logo=robot-framework&logoColor=white)
-![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-
-### 💻 Linguagens & Ferramentas
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Appium](https://img.shields.io/badge/-Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
-![YAML](https://img.shields.io/badge/-YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 📱 Plataformas Mobile
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/-iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-
-### 🔄 CI/CD & Cloud
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
- 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lichyot&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-</div>
+```yaml
+nome: Douglas Ferreira
+cargo: Engenheiro de Qualidade de Software (QA)
+foco:
+  - Automação de testes de API, Web e Mobile
+  - Testes de contrato e validação de JSON Schema
+  - Integração contínua com GitHub Actions e Docker
+estudando:
+  - Playwright
+  - Testes mobile com Appium
+  - Estruturas de Dados e Algoritmos em Python
+lema: "A qualidade nunca é um acidente; é sempre o resultado de um esforço inteligente."
+```
 
 ---
 
-
-
-
-## 📂 Projetos em Destaque
+## 🛠️ Stack
 
 <div align="center">
 
-[![Teste API Robot Framework](https://github-readme-stats.vercel.app/api/pin/?username=lichyot&repo=Teste-API-Robot-Framework&theme=tokyonight)](https://github.com/lichyot/Teste-API-Robot-Framework)
-[![Teste EBAC UI](https://github-readme-stats.vercel.app/api/pin/?username=lichyot&repo=teste-ebac-ui&theme=tokyonight)](https://github.com/lichyot/teste-ebac-ui)
+**🧪 Testes**
+
+<img src="https://img.shields.io/badge/Robot_Framework-0d1117?style=for-the-badge&logo=robotframework&logoColor=white" />
+<img src="https://img.shields.io/badge/Cypress-0d1117?style=for-the-badge&logo=cypress&logoColor=69D3A7" />
+<img src="https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33" />
+<img src="https://img.shields.io/badge/Appium-0d1117?style=for-the-badge&logo=appium&logoColor=EE376D" />
+<img src="https://img.shields.io/badge/Gherkin-0d1117?style=for-the-badge&logo=cucumber&logoColor=23D96C" />
+
+**💻 Linguagens**
+
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/YAML-0d1117?style=for-the-badge&logo=yaml&logoColor=CB171E" />
+
+**📱 Mobile**
+
+<img src="https://img.shields.io/badge/Android-0d1117?style=for-the-badge&logo=android&logoColor=3DDC84" />
+<img src="https://img.shields.io/badge/iOS-0d1117?style=for-the-badge&logo=apple&logoColor=white" />
+
+**🔄 CI/CD & Ferramentas**
+
+<img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
+<img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" />
+<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/Swagger-0d1117?style=for-the-badge&logo=swagger&logoColor=85EA2D" />
 
 </div>
 
 ---
 
-## 🌱 Atualmente aprendendo
+## 📊 Estatísticas
 
-- 📱 Testes de aplicações **mobile** com Appium e ferramentas nativas
-- 🔧 Novas abordagens e ferramentas de **automação**
-- 🧠 Aperfeiçoando habilidades como **Engenheiro de Qualidade de Software**
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lichyot&theme=tokyonight" alt="Resumo do perfil" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lichyot&theme=tokyonight" alt="Estatísticas" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lichyot&theme=tokyonight" alt="Linguagens mais usadas" />
+
+<img src="https://streak-stats.demolab.com?user=lichyot&theme=tokyonight&hide_border=true&background=0d1117&locale=pt_BR" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📂 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 📁 [**compras**](https://github.com/lichyot/compras) | Projeto de testes de API | <img src="https://img.shields.io/badge/API-0d1117?style=flat-square&logo=swagger&logoColor=85EA2D" /> |
+| 📁 [**api-contrato-ebac**](https://github.com/lichyot/api-contrato-ebac) | Testes de API e de contrato | <img src="https://img.shields.io/badge/Contrato-0d1117?style=flat-square&logo=json&logoColor=white" /> |
+| 📁 [**robot-api**](https://github.com/lichyot/robot-api) | Testes de API com Robot Framework | <img src="https://img.shields.io/badge/Robot_Framework-0d1117?style=flat-square&logo=robotframework&logoColor=white" /> |
+| 📁 [**robot-framework-mobile**](https://github.com/lichyot/robot-framework-mobile) | Base para automação mobile | <img src="https://img.shields.io/badge/Appium-0d1117?style=flat-square&logo=appium&logoColor=EE376D" /> |
+| 📁 [**clone-tabnews**](https://github.com/lichyot/clone-tabnews) | Implementação do TabNews (curso.dev) | <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" /> |
+| 📁 [**est_alg_galego**](https://github.com/lichyot/est_alg_galego) | Estruturas de Dados e Algoritmos | <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" /> |
 
 ---
 
@@ -83,16 +102,15 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/douglas-ferreira-ti/)
+<a href="https://www.linkedin.com/in/douglas-ferreira-ti/"><img src="https://img.shields.io/badge/Fale_comigo_no_LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+
+<br/><br/>
+
+<i>💙 Obrigado pela visita!</i>
 
 </div>
 
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=lichyot&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-  
-  <h4>💙 Obrigado pela visita!</h4>
-  
-  <i>"A qualidade nunca é um acidente; é sempre o resultado de um esforço inteligente." – John Ruskin</i>
-</div>
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:1f2a48,100:0d1117&height=120&section=footer" alt="Footer" />
+</p>
